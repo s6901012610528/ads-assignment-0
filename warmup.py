@@ -3,7 +3,12 @@ def sum_even(numbers: list) -> int:
     Return 0 if the list is empty or has no even numbers.
     """
     # TODO (Commit 2): Implement this function
-    pass
+    Sum, i = 0, 0
+    while(i < len(numbers)):
+        if(numbers[i]%2 == 0):
+            Sum = Sum + numbers[i]
+        i = i + 1
+    return Sum
 
 
 class BankAccount:
